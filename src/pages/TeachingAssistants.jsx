@@ -37,6 +37,12 @@ const teachingAssistants = [
     bio: 'Srisurya Chandramouli was already a rising force in mridangam before joining IPAC under Jagadeeswaran Jayaprakash in 2012, having won several competitions including the best mridangist prize in the junior category at the prestigious Cleveland Aradhana. He was an active presence in the Seattle Carnatic music scene until 2016, when he stepped away for college. He returned to training in 2025 and has since taken on the role of teaching assistant at IPAC, bringing his competition-tested experience to younger students.',
   },
   {
+    id: 'madhav',
+    name: 'Madhav Ganapathy',
+    profile: '/photos/students/madhav/profile.jpg',
+    bio: 'Madhav Ganapathy brings the same hardworking, never-give-up spirit to his role as a teaching assistant that has defined his own training. Known for his soothing playing and amazing sarvalaghu patterns, he is deeply committed to every student he works with and has become a favorite among the younger kids at IPAC, who look up to him both as a mridangist and as a mentor.',
+  },
+  {
     id: 'anirud',
     name: 'Anirud Parthasarathy',
     profile: '/photos/students/anirud/profile.jpeg',
