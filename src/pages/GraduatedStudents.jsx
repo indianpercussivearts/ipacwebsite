@@ -66,6 +66,17 @@ const graduated = [
       '/photos/students/srikaran/concert-02.jpeg',
     ],
   },
+  {
+    id: 'madhav',
+    name: 'Madhav Ganapathy',
+    graduationDate: 'Placeholder',
+    profile: '/photos/students/madhav/profile.jpg',
+    bio: 'Madhav Ganapathy is widely regarded as one of IPAC\'s most hardworking students, with a never-give-up attitude that shows up in every class and every rehearsal. Jagadeeswaran Jayaprakash often holds Madhav up as the poster child for other students, pointing to his discipline as proof of what sustained effort can achieve. His playing carries a soothing, unhurried quality, and he is especially known for his amazing sarvalaghu patterns that are as pleasing to listen to as they are technically demanding.',
+    funFact: 'Whenever given a choice between an easy and a difficult challenge, Madhav always picks the hardest one — and somehow executes it with perfection. Outside of mridangam, he has become an informal mentor to several high schoolers, offering candid, no-nonsense advice on which courses (and teachers) are worth taking and which aren\'t.',
+    concertPhotos: [
+      '/photos/students/madhav/profile.jpg',
+    ],
+  },
 ]
 
 export default function GraduatedStudents() {
